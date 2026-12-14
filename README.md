@@ -1,51 +1,33 @@
-# Maintenance Deed Format Bangla — Easy CV BD | ভরণপোষণ চুক্তিপত্র ফরম্যাট
+# ভরণপোষণ চুক্তিপত্র ফরম্যাট — Maintenance Deed Format Bangla
 
-**Maintenance agreement/deed format in Bangla for Bangladesh.** Generate a ভরণপোষণ (maintenance) agreement with the Easy CV BD legal generator — parties, monthly amount and terms — then download/print. Public demo/SEO guide only, README only, no source code. Format guide, not legal advice.
+স্ত্রী, সন্তান বা নির্ভরশীল সদস্যের **ভরণপোষণ (maintenance)**-এর পরিমাণ ও শর্ত লিখিতভাবে ঠিক থাকলে পরিবারে ভুল বোঝাবুঝি কমে। Easy CV BD-এর এই generator দিয়ে বাংলায় মাসিক পরিমাণ ও পরিশোধের শর্তসহ একটি গোছানো **ভরণপোষণ চুক্তিপত্র** তৈরি করে print করা যায়।
 
-**বাংলাদেশের জন্য বাংলায় ভরণপোষণ চুক্তিপত্র ফরম্যাট।** Easy CV BD লিগ্যাল জেনারেটর দিয়ে পক্ষ, মাসিক পরিমাণ ও শর্তসহ ভরণপোষণ চুক্তি তৈরি করে ডাউনলোড/প্রিন্ট করুন। শুধু পাবলিক ডেমো/SEO গাইড, শুধু README, কোনো সোর্স কোড নেই। ফরম্যাট গাইড, আইনি পরামর্শ নয়।
+👉 **[ভরণপোষণ চুক্তিপত্র তৈরি করুন](https://easycvbd.com/legal/maintenance_deed_format.php)** · [সব আইনি ডকুমেন্ট](https://easycvbd.com/legal/index.php)
 
-## Live generator / লাইভ জেনারেটর
+## চুক্তিতে যা যা থাকে
 
-👉 https://easycvbd.com/legal/maintenance_deed_format.php
+- **পক্ষদ্বয়ের পরিচয়** — ভরণপোষণ প্রদানকারী ও গ্রহীতার নাম-ঠিকানা
+- **মাসিক পরিমাণ** — প্রতি মাসে কত টাকা দেওয়া হবে তা অঙ্কে ও কথায়
+- **পরিশোধের শর্ত** — কোন তারিখে ও কীভাবে পরিশোধ করা হবে
+- **মেয়াদ ও শর্তাবলি** — কতদিন পর্যন্ত এবং কোন শর্তে এই ব্যবস্থা চলবে
+- **সাক্ষী ও স্বাক্ষর** — উভয় পক্ষ ও সাক্ষীদের স্বাক্ষরের জায়গা
 
-All legal tools / সব লিগ্যাল টুল: https://easycvbd.com/legal/index.php | Main site / মূল সাইট: https://easycvbd.com/
+## কীভাবে তৈরি করবেন
 
-## Features (English)
+1. Generator-এ পক্ষ ও ভরণপোষণের তথ্য পূরণ করুন।
+2. পরিমাণ ও শর্ত যাচাই করে download/print করুন।
+3. সাক্ষীসহ স্বাক্ষর করে, প্রয়োজনে নোটারি সম্পন্ন করুন।
 
-- Maintenance deed format in Bangla
-- Party, amount and payment terms sections
-- Fill-in generator, print-ready output
-- Mobile and computer friendly
+## সাধারণ প্রশ্ন
 
-## ফিচারসমূহ (বাংলা)
+**কারা এই চুক্তি ব্যবহার করেন?**
+যেসব পরিবার ভরণপোষণের শর্ত আনুষ্ঠানিকভাবে লিখে রাখতে চায়।
 
-- বাংলায় ভরণপোষণ চুক্তিপত্র ফরম্যাট
-- পক্ষ, পরিমাণ ও পরিশোধের শর্ত সেকশন
-- পূরণযোগ্য জেনারেটর, প্রিন্ট-রেডি আউটপুট
-- মোবাইল ও কম্পিউটারে চলে
+**পরিমাণ পরে বদলানো যাবে?**
+দুই পক্ষের সম্মতিতে নতুন করে চুক্তি সংশোধন করা যায়; বিরোধ থাকলে আইনজীবীর পরামর্শ নিন।
 
-## How to use / কীভাবে ব্যবহার করবেন
+*এটি প্রচলিত ফরম্যাটের খসড়া, আইনি পরামর্শ নয়।*
 
-1. Open the live generator. / লাইভ জেনারেটর খুলুন।
-2. Enter party and maintenance details. / পক্ষ ও ভরণপোষণের তথ্য দিন।
-3. Download/print and sign/notarize as required. / ডাউনলোড/প্রিন্ট করে প্রয়োজনে স্বাক্ষর/নোটারি করুন।
+---
 
-## Screenshot / স্ক্রিনশট
-
-Screenshot placeholder: live generator above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ জেনারেটর উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-maintenance deed format bangla, voronposhon chuktipotro, maintenance agreement bangladesh, ভরণপোষণ চুক্তিপত্র, খোরপোষ চুক্তি, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Legal advice?** No, format guide only.
-**Who uses it?** Families formalizing maintenance support terms.
-**Source code?** No, README-only demo.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**আইনি পরামর্শ কি?** না, শুধু ফরম্যাট গাইড।
-**কারা ব্যবহার করে?** ভরণপোষণের শর্ত আনুষ্ঠানিক করা পরিবার।
-**সোর্স কোড আছে কি?** না, শুধু README ডেমো।
+*Easy CV BD — আইনি ডকুমেন্ট ও career tools: [easycvbd.com](https://easycvbd.com/)*
